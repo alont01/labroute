@@ -55,3 +55,31 @@ The orchestrator routes only when exactly one acceptance score exceeds 0.5. Othe
 ## Contributing
 
 Useful next contributions include evaluation on separate exercise families and calibration of the manual review threshold. Include synthetic regression fixtures and run the tests before submitting a pull request. The project has no target connection or scanning functionality.
+
+## Fine-tune SmolLM2 specialists
+
+See the [dataset plan](DATA_PLAN.md) for the pilot and proposed 2,400-report collection. This supervised experiment is separate from the MiniLM reinforcement learning pipeline. It learns one rank-8 LoRA update per category on the final MLP down projection of [SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) (Apache-2.0). Each update has 16,896 trainable parameters. Only the next tokens “ yes” and “ no” compete. The adapters classify written summaries and do not generate reports.
+
+Run in a Python 3.11 virtual environment from the repository root.
+
+```sh
+python -m pip install -r requirements-tune.txt
+mkdir -p build/smol
+base=https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/resolve/12fd25f77366fa6b3b4b768ec3050bf629380bac
+for f in config.json tokenizer_config.json tokenizer.json special_tokens_map.json model.safetensors; do
+  curl -fLsS "$base/$f" -o "build/smol/$f" || exit 1
+done
+python tune.py
+python tune.py --balanced --out build/balanced
+python tune.py --balanced --out build/balanced --reuse
+```
+
+The CPU run caches the frozen transformer computation, trains for 100 full-batch AdamW updates at 0.003 and saves the lowest validation loss checkpoint. Each local safetensors file stores A, B and step. Merge with W + B @ A at model.layers.29.mlp.down_proj. The script checks that a merged forward pass agrees on every test decision. Only a single positive vote routes a case. Zero or multiple votes mean review, counted as correct only for OTHER.
+
+| Run | XSS F1 | SQL injection F1 | Missing authorization F1 | Correct routes including review |
+|---|---:|---:|---:|---:|
+| Untuned | 0 | 0 | 0 | 6/24 |
+| [Initial](benchmarks/initial.json) | 0.286 | 0 | 0.500 | 8/24 |
+| [Exploratory, positive weight 3](benchmarks/balanced.json) | 0.546 | 0.727 | 0.714 | 14/24 |
+
+The untuned model always declined. We chose the balanced follow-up after inspecting the initial results. Its 5/8 easy, 5/8 medium and 4/8 hard scores reuse the same synthetic evaluation. These are development results and require independent replication. The original six-row keyword demo uses different data and is not comparable.

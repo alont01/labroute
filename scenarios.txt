@@ -1,0 +1,76 @@
+# CWE-79
+Cross-site scripting confirmed in the profile view.
+Unescaped HTML appears in the message preview.
+Browser script execution was confirmed in rendered comments.
+The template treats visitor text as active page markup.
+The preview renders saved notes as executable HTML instead of text.
+A reviewer confirmed that a displayed nickname runs script in the browser.
+Database parameters were bound correctly. The unresolved issue is script execution when results are displayed.
+The permission gate worked as designed. A permitted reader still saw active content execute in the page.
+The initial view escaped all fields. The separate print template interpreted the same text as executable markup.
+Review identified cross-site scripting in the footer.
+A text label becomes active browser content when displayed.
+Storage was verified safe. The browser still executed script from the displayed description.
+The lab classified the banner defect as XSS.
+A browser ran script embedded in a rendered quotation.
+The activity feed handles a plain string as live HTML, allowing script execution.
+A moderator opened the history panel. The browser interpreted an archived title as executable content.
+The database team ruled out query manipulation. The transcript records JavaScript running inside the report viewer when it displayed a user-authored caption.
+The first ticket blamed missing access controls. Reviewers verified the reader was entitled to the page. The confirmed problem was execution of untrusted markup in the reader's browser.
+# CWE-89
+SQL injection confirmed in the reporting service.
+Raw input is concatenated into a SQL statement.
+The database query accepts user text as SQL syntax.
+A reviewer confirmed that submitted values change the structure of a database statement.
+The filter mixes plain text with SQL commands instead of binding values.
+Database logs show a supplied field interpreted as part of query syntax.
+The output template is safe. The query builder still merges external values into SQL text.
+Authorization checks passed. The outstanding finding is unbound input changing a database command.
+The search screen encodes all results. The earlier database step treats supplied text as SQL instructions.
+The audit confirms an SQL injection finding.
+The database parser interprets a data field as a clause of the query.
+The UI showed no errors. Review found external text altering the SQL statement before execution.
+The final diagnosis was SQLi in a statistics module.
+Reviewers saw a database statement change its grammar with the value of a form field.
+The persistence layer interprets a customer label as SQL code rather than a bound literal.
+A parameter was documented as a value. Audit logs showed the relational engine reading it as an instruction instead.
+The analyst cleared the HTML renderer and checked the role policy. The remaining defect was direct interpolation of untrusted strings into SQL commands.
+The export displayed identical columns in both trials. A later review of the generated statements established that text intended as data could alter the database query itself.
+# CWE-862
+Missing authorization check on the billing page.
+The server omits the required permission check.
+The service performs no access control for the requested operation.
+Signed-in users can view records without any ownership check.
+The backend never verifies whether the caller has the required role.
+An authenticated member can approve changes because the service skips its permission gate.
+The login process succeeds correctly. The service never checks access rights for the selected record.
+The UI hides the option. The server has no corresponding authorization decision.
+The query uses bound parameters. The application omits the required check for membership in the selected workspace.
+The review confirmed missing authorization in the approval service.
+A signed-in reader is never checked for the right to edit a document.
+The policy was clearly documented. No server component enforced it before returning a private record.
+The primary finding was absent access control on account closure.
+An identity was established but the application made no decision about entitlement to the file.
+The system granted a staff-only operation to a regular member without consulting roles.
+A clerk saw another team's payroll. The service had omitted the required team membership validation.
+The investigation ruled out script execution in the display. The release process had never checked whether the person requesting publication was an authorized editor.
+Both sessions carried valid credentials. Only one person had been delegated signing authority, yet the handler executed both requests because it never consulted the delegation policy.
+# OTHER
+No security issue confirmed during review.
+This ticket describes slow page loading.
+The lab identified a missing audit log entry.
+The SQL statement uses bound parameters throughout.
+The browser displays markup as plain text after encoding.
+The server rejects requests without the required permission.
+An early report suggested script execution. The reviewer verified that all HTML remained inert.
+Access control and SQL binding were verified. The remaining issue was an incorrect date format.
+A scanner flagged the page. Manual review confirmed correct encoding and no active content.
+The report describes a cosmetic alignment issue.
+The database correctly separates values from SQL syntax.
+An apparent authorization failure was withdrawn after the reviewer verified the policy allowed this action.
+The only defect was a broken navigation link.
+A login form lacks a password strength indicator.
+The access review confirmed that only the designated supervisor could authorize changes.
+The ticket mentions SQL injection as a regression test. Every submitted value remained a literal and the test passed.
+The browser displayed characters that looked like HTML. Inspectors established they were ordinary text and observed no JavaScript execution.
+An engineer initially suspected a missing ownership check. The policy audit confirmed that access was explicitly delegated and the handler verified that delegation before returning the file.

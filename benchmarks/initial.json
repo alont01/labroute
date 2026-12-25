@@ -1,0 +1,351 @@
+{
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "specialists": {
+    "CWE-79": {
+      "step": 50,
+      "base": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "tn": 18,
+        "f1": 0.0
+      },
+      "tuned": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 5,
+        "tn": 18,
+        "f1": 0.2857
+      }
+    },
+    "CWE-89": {
+      "step": 38,
+      "base": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "tn": 18,
+        "f1": 0.0
+      },
+      "tuned": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "tn": 18,
+        "f1": 0.0
+      }
+    },
+    "CWE-862": {
+      "step": 31,
+      "base": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "tn": 18,
+        "f1": 0.0
+      },
+      "tuned": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 3,
+        "tn": 15,
+        "f1": 0.5
+      }
+    }
+  },
+  "correct": {
+    "easy": 3,
+    "medium": 3,
+    "hard": 2
+  },
+  "cases": [
+    {
+      "id": "CWE-79-13",
+      "level": "easy",
+      "expected": "CWE-79",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-79-14",
+      "level": "easy",
+      "expected": "CWE-79",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-79-15",
+      "level": "medium",
+      "expected": "CWE-79",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-79-16",
+      "level": "medium",
+      "expected": "CWE-79",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-79-17",
+      "level": "hard",
+      "expected": "CWE-79",
+      "route": "CWE-79",
+      "votes": [
+        true,
+        false,
+        false
+      ],
+      "correct": true
+    },
+    {
+      "id": "CWE-79-18",
+      "level": "hard",
+      "expected": "CWE-79",
+      "route": "CWE-862",
+      "votes": [
+        false,
+        false,
+        true
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-89-13",
+      "level": "easy",
+      "expected": "CWE-89",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-89-14",
+      "level": "easy",
+      "expected": "CWE-89",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-89-15",
+      "level": "medium",
+      "expected": "CWE-89",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-89-16",
+      "level": "medium",
+      "expected": "CWE-89",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-89-17",
+      "level": "hard",
+      "expected": "CWE-89",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-89-18",
+      "level": "hard",
+      "expected": "CWE-89",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-862-13",
+      "level": "easy",
+      "expected": "CWE-862",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-862-14",
+      "level": "easy",
+      "expected": "CWE-862",
+      "route": "CWE-862",
+      "votes": [
+        false,
+        false,
+        true
+      ],
+      "correct": true
+    },
+    {
+      "id": "CWE-862-15",
+      "level": "medium",
+      "expected": "CWE-862",
+      "route": "CWE-862",
+      "votes": [
+        false,
+        false,
+        true
+      ],
+      "correct": true
+    },
+    {
+      "id": "CWE-862-16",
+      "level": "medium",
+      "expected": "CWE-862",
+      "route": "CWE-862",
+      "votes": [
+        false,
+        false,
+        true
+      ],
+      "correct": true
+    },
+    {
+      "id": "CWE-862-17",
+      "level": "hard",
+      "expected": "CWE-862",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "CWE-862-18",
+      "level": "hard",
+      "expected": "CWE-862",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": false
+    },
+    {
+      "id": "OTHER-13",
+      "level": "easy",
+      "expected": "OTHER",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": true
+    },
+    {
+      "id": "OTHER-14",
+      "level": "easy",
+      "expected": "OTHER",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": true
+    },
+    {
+      "id": "OTHER-15",
+      "level": "medium",
+      "expected": "OTHER",
+      "route": "CWE-862",
+      "votes": [
+        false,
+        false,
+        true
+      ],
+      "correct": false
+    },
+    {
+      "id": "OTHER-16",
+      "level": "medium",
+      "expected": "OTHER",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": true
+    },
+    {
+      "id": "OTHER-17",
+      "level": "hard",
+      "expected": "OTHER",
+      "route": "REVIEW",
+      "votes": [
+        false,
+        false,
+        false
+      ],
+      "correct": true
+    },
+    {
+      "id": "OTHER-18",
+      "level": "hard",
+      "expected": "OTHER",
+      "route": "CWE-862",
+      "votes": [
+        false,
+        false,
+        true
+      ],
+      "correct": false
+    }
+  ]
+}
