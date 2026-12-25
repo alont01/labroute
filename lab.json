@@ -1,0 +1,17 @@
+{
+  "components": ["portal", "orders", "storage"],
+  "dependencies": [["portal", "orders"], ["orders", "storage"]],
+  "train": [
+    ["portal", "HTML rendering lacks output encoding", "CWE-79"],
+    ["portal", "Template displays unescaped HTML", "CWE-79"],
+    ["orders", "SQL query lacks parameter binding", "CWE-89"],
+    ["orders", "Database query concatenates input", "CWE-89"],
+    ["orders", "Missing permission check on order", "CWE-862"],
+    ["orders", "Authorization check absent for account", "CWE-862"]
+  ],
+  "test": [
+    ["portal", "Unescaped output in HTML template", "CWE-79"],
+    ["orders", "SQL query concatenates values", "CWE-89"],
+    ["orders", "Account permission check missing", "CWE-862"]
+  ]
+}
