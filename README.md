@@ -2,6 +2,10 @@
 
 An offline experiment in routing labeled lab findings to security review specialists. Supply a component inventory and written findings. LabRoute draws the declared dependencies, learns which review category to choose, and exports chat training examples.
 
+## Current roadmap
+
+The [local model selection and retraining plan](ROADMAP.md) prioritizes one shared evaluator, offline cost comparisons and reversible model updates. The first comparison will test whether separate specialist roles justify their cost. The profile interface is planned. The scripts below are standalone experiments.
+
 ## Proposed web pilot
 
 Read the [dynamic web environment plan](WEB_PLAN.md) for the proposed publishing, expenses and support exercises. The current simulator runs in the terminal.
