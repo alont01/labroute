@@ -2,6 +2,10 @@
 
 An offline experiment in routing labeled lab findings to security review specialists. Supply a component inventory and written findings. LabRoute draws the declared dependencies, learns which review category to choose, and exports chat training examples.
 
+## Play a simulated remediation review
+
+Run `python3 play_sim.py --seed 42` to play both the dispatcher and specialist. Run `python3 train_sim.py` to train four tabular RL policies and replay a ticket. No model downloads are required. See [the simulator walkthrough](SIMULATION.md) for actions, rewards, results and limitations.
+
 ## Run the keyword baseline
 
 Python 3.10+ with no third-party packages.

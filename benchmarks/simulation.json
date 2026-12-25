@@ -1,0 +1,96 @@
+{
+  "episodes_per_agent": 5000,
+  "seed": 42,
+  "CWE-79": {
+    "cases": 27,
+    "correct": 27,
+    "supported": 27,
+    "false_closures": 0,
+    "wrong_dispatches": 0,
+    "mean_steps": 2.333,
+    "mean_return": 2.867
+  },
+  "CWE-89": {
+    "cases": 27,
+    "correct": 27,
+    "supported": 27,
+    "false_closures": 0,
+    "wrong_dispatches": 0,
+    "mean_steps": 2.333,
+    "mean_return": 2.867
+  },
+  "CWE-862": {
+    "cases": 27,
+    "correct": 27,
+    "supported": 27,
+    "false_closures": 0,
+    "wrong_dispatches": 0,
+    "mean_steps": 2.333,
+    "mean_return": 2.867
+  },
+  "team": {
+    "cases": 81,
+    "correct": 81,
+    "supported": 81,
+    "false_closures": 0,
+    "wrong_dispatches": 0,
+    "mean_steps": 2.333,
+    "mean_return": 4.633
+  },
+  "levels": {
+    "easy": {
+      "cases": 27,
+      "correct": 27,
+      "supported": 27,
+      "false_closures": 0,
+      "wrong_dispatches": 0,
+      "mean_steps": 2.0,
+      "mean_return": 4.7
+    },
+    "medium": {
+      "cases": 27,
+      "correct": 27,
+      "supported": 27,
+      "false_closures": 0,
+      "wrong_dispatches": 0,
+      "mean_steps": 2.0,
+      "mean_return": 4.7
+    },
+    "hard": {
+      "cases": 27,
+      "correct": 27,
+      "supported": 27,
+      "false_closures": 0,
+      "wrong_dispatches": 0,
+      "mean_steps": 3.0,
+      "mean_return": 4.5
+    }
+  },
+  "always_close": {
+    "cases": 81,
+    "correct": 9,
+    "supported": 0,
+    "false_closures": 72,
+    "wrong_dispatches": 0,
+    "mean_steps": 1.0,
+    "mean_return": -8.0
+  },
+  "always_reopen": {
+    "cases": 81,
+    "correct": 45,
+    "supported": 0,
+    "false_closures": 0,
+    "wrong_dispatches": 0,
+    "mean_steps": 1.0,
+    "mean_return": -3.0
+  },
+  "always_escalate": {
+    "cases": 81,
+    "correct": 27,
+    "supported": 0,
+    "false_closures": 0,
+    "wrong_dispatches": 0,
+    "mean_steps": 1.0,
+    "mean_return": -3.0
+  }
+}

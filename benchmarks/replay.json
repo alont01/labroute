@@ -1,0 +1,76 @@
+{
+  "orchestrator": [
+    {
+      "observation": [
+        "shared"
+      ],
+      "action": "read brief",
+      "reward": -0.2,
+      "next_observation": [
+        "persistence"
+      ]
+    },
+    {
+      "observation": [
+        "persistence"
+      ],
+      "action": "CWE-89",
+      "reward": -0.3,
+      "next_observation": [
+        "advice",
+        "escalate"
+      ]
+    },
+    {
+      "observation": [
+        "advice",
+        "escalate"
+      ],
+      "action": "escalate",
+      "reward": 5,
+      "next_observation": [
+        "advice",
+        "escalate"
+      ]
+    }
+  ],
+  "specialist": [
+    {
+      "observation": [
+        "unread",
+        "unread"
+      ],
+      "action": "parameter binding review",
+      "reward": -0.1,
+      "next_observation": [
+        "pass",
+        "unread"
+      ]
+    },
+    {
+      "observation": [
+        "pass",
+        "unread"
+      ],
+      "action": "database regression result",
+      "reward": -0.1,
+      "next_observation": [
+        "pass",
+        "missing"
+      ]
+    },
+    {
+      "observation": [
+        "pass",
+        "missing"
+      ],
+      "action": "escalate",
+      "reward": 3,
+      "next_observation": [
+        "pass",
+        "missing"
+      ]
+    }
+  ],
+  "expected": "escalate"
+}
